@@ -270,7 +270,7 @@ exports.changePassword = asyncHandler(async (req, res) => {
     await userDetails.save();
     await mailSender(
         userDetails?.email,
-        "Himalaya Carpets | Password Changed Successfully.",
+        "TaleeO | Password Changed Successfully.",
         passwordChangeSuccessTemplate(`${userDetails.firstName} `)
     );
     //Send Response
@@ -375,7 +375,7 @@ exports.forgotPassword = asyncHandler(async (req, res) => {
     await userDetails.save();
     await mailSender(
         userDetails?.email,
-        "Himalaya Carpets | Password Changed Successfully.",
+        "TaleeO | Password Changed Successfully.",
         passwordChangeSuccessTemplate(`${userDetails.firstName} `)
     );
     return res.success("Password Changed Successfully.");

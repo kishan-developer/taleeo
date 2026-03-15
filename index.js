@@ -83,30 +83,8 @@ app.use("/api/v1", router);
 
 // Default route
 app.get("/", (req, res) => {
-  res.send("Sands Of Kashi APIs Live ");
+  res.send("Taleeo APIs Live ");
 });
-
-// Dymmy Users data 
-
-app.get("/users", (req, res) => {
-  res.json([
-    {
-    "name":"User 1",
-    "role": "FrontEnd Developer"
-  },{
-    "name":"User 2",
-    "role": "BackEnd Developer"
-  },
-  {
-    "name":"User 3",
-    "role": "Site Incharge"
-  },
-  {
-    "name":"User 3",
-    "role": "Social Media Manager"
-  }
-  ])
-})
 
 // Serve static files
 app.use("/images/products", express.static("/root/uploads/image/products"));

@@ -1,5 +1,5 @@
 {
-    "name": "backend",
+    "name": "taleeo_backend",
     "version": "1.0.0",
     "main": "index.js",
     "scripts": {
@@ -11,7 +11,7 @@
         "type": "git",
         "url": ""
     },
-    "author": "Adshelter",
+    "author": "taleeo",
     "license": "ISC",
     "bugs": {
         "url": ""

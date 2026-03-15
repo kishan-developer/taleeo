@@ -5,27 +5,17 @@ const {
     isAdmin,
 } = require("../../middleware/auth.middleware");
 const userRouter = require("./user.routes");
-const couponRouter = require("./coupon.routes");
-const adminOfferRouter = require("./offer.routes");
 
-// Hotel
-const bookingRouter = require("./booking.routes");
-const roomrouter = require("./room.routes");
 
 // Private Routes For Admin - For Hotel
 adminRouter.use(isAuthenticated, isAdmin);
 
-adminRouter.use("/booking", bookingRouter);
-
-adminRouter.use("/room", roomrouter)
 
 adminRouter.use("/user", userRouter);
 
-adminRouter.use("/coupon", couponRouter);
 
-adminRouter.use("/offer", adminOfferRouter);
 
-adminRouter.get('/newsletters',async(req,res)=>{
+adminRouter.get('/newsletters', async(req, res)=>{
     try {
         const emails = await NewsletterModel.find({});
         return res.status(200).json(emails)
